@@ -1,0 +1,8 @@
+GCSObjectExistenceSensor(
+    task_id="wait_for_file",
+    bucket="my-bucket",
+    object="landing/sales.csv",
+    poke_interval=300,                 # check every 5 minutes
+    timeout=3600,                      # wait up to 1 hour
+    mode="reschedule"
+    )
